@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Practice Website</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <header>
+        <h1>Student Registration Form</h1>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="form.html" class="active">Form</a>
+        <a href="about.html" class="active">About</a>
+    </nav>
+    </header>
+</head>
+
+<main>
+<form id="regForm" action="#" method="post">
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3" maxlength="50" pattern="[A-Za-z\s]+" title="Full name should only contain letters and spaces.">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+    <label for="phone">Mobile Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="03[0-9]{9}" title="Enter a valid Pakistani phone number starting with 03 followed by 9 digits.">
+
+    <p class="group-title">Gender:</p>
+    <div class="options">
+        <label><input type="radio" name="gender" value="male" required> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+    </div>
+    <br>
+    <label for="program">Program:</label>
+    <select id="program" name="program" required>
+        <option value="">Select a program</option>
+        <option value="bscs">Bachelor of Science in Computer Science</option>
+        <option value="bsit">Bachelor of Science in Information Technology</option>
+        <option value="bsse">Bachelor of Science in Software Engineering</option>
+    </select>
+
+    <p class="group-title">Interests:</p>
+    
+    <div class="options">
+        <label><input type="checkbox" name="interests" value="web"> Web Development</label>
+        <label><input type="checkbox" name="interests" value="ai"> Artificial Intelligence</label>
+        <label><input type="checkbox" name="interests" value="networking"> Networking</label>
+    </div>
+
+    <br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required minlength="6" maxlength="20">
+    
+    <br>
+
+    <label for="confirm">Confirm Password:</label>
+    <input type="password" id="confirm" name="confirm_password" required minlength="6" maxlength="20">
+    <span id="msg" class="error"></span>
+
+    <br>
+    <label for="comments">Comments:</label>
+    <textarea id="comments" name="comments" rows="4" maxlength="200" placeholder="Enter your comments here..." ></textarea>
+
+    <br>
+
+    <label class="terms">
+        <input type="checkbox" name="terms" required> I agree to the terms and conditions</label>
+
+    <br>
+
+    <div class="buttons"> 
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </div>
+</form>
+
+<p>
+    <a href="index.html">Back to Home</a>
+</p>
+</main>
+<footer>
+    <p>&copy; 2601563 Muhammad Abdullah. All rights reserved.</p>
+</footer>
+</html>

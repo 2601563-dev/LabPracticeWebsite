@@ -1,0 +1,55 @@
+.about {
+    background-color: lightgray;
+    margin:0px 10px;
+    padding:1px 20px;
+    color:white;
+}
+nav a {
+    background-color: lightgray;
+    color: whitesmoke;
+    text-decoration: underline;
+    margin:10px 10px;
+}
+header {
+    background-color: rgb(172, 240, 45);
+    margin:10px 10px;
+    padding: 10px;
+    text-align: center;
+    Color: white;
+}
+footer {
+    background-color: rgb(172, 240, 45);
+    margin:10px 10px;
+    padding: 10px;
+    text-align: center;
+}
+main {
+    background-color: lightgray;
+    margin:10px 10px;
+    padding: 10px;
+}
+main form {
+    color: green;
+    margin:10px 10px;
+    padding: 10px;
+    text-align: center;
+}
+#comments {
+        color: blue;
+    }
+main p {
+    text-align: center;
+}
+main p a{
+    color: yellow;
+    font-style: italic;
+    }
+a:hover {
+    color: white;
+    font-style: bold;
+}
+body img {
+    background-color: lightblue;
+    border: 5px solid green;
+    width: 25%;
+}
