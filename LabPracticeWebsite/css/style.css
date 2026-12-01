@@ -4,6 +4,9 @@
     padding:1px 20px;
     color:white;
 }
+ol {
+    color:yellow;
+}
 nav a {
     background-color: lightgray;
     color: whitesmoke;
