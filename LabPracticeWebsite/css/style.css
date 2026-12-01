@@ -56,3 +56,6 @@ body img {
     border: 5px solid green;
     width: 25%;
 }
+label {
+    margin-top: 20px;
+}

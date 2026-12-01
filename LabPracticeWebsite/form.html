@@ -20,21 +20,40 @@
 
 <main>
 <form id="regForm" action="#" method="post">
-    <label for="fullname">Full Name:</label>
-    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3" maxlength="50" pattern="[A-Za-z\s]+" title="Full name should only contain letters and spaces.">
+    <label for="ProfilePicture">Profile Picture:</label>
+    <input type="file" id="ProfilePicture" name="ProfilePicture" accept="image/*" required>
+    <br>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3" maxlength="50" pattern="[A-Za-z\s]+" title="Full name should only contain letters and spaces.">
 
-    <label for="email">Email:</label>
-    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
 
-    <label for="phone">Mobile Number:</label>
-    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="03[0-9]{9}" title="Enter a valid Pakistani phone number starting with 03 followed by 9 digits.">
-
-    <p class="group-title">Gender:</p>
-    <div class="options">
+        <label for="phone">Mobile Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required pattern="03[0-9]{9}" title="Enter a valid Pakistani phone number starting with 03 followed by 9 digits.">
+        <br>
+        <label for="cnic">CNIC:</label>
+        <input type="text" id="cnic" name="cnic" placeholder="Enter your CNIC" required pattern="[0-9]{5}-[0-9]{7}-[0-9]" title="Enter a valid 13-digit CNIC number.">
+        <br>
+        <p class="group-title">Gender:</p>
+        <div class="options">
         <label><input type="radio" name="gender" value="male" required> Male</label>
         <label><input type="radio" name="gender" value="female"> Female</label>
         <label><input type="radio" name="gender" value="other"> Other</label>
-    </div>
+        </div>
+        <br>
+    </fieldset>
+    <label for="city">City:</label>
+    <select id="city" name="city" required>
+        <option value="">Select a city</option>
+        <option value="islamabad">Islamabad</option>
+        <option value="lahore">Lahore</option>
+        <option value="karachi">Karachi</option>
+        <option value="peshawar">Peshawar</option>
+        <option value="quetta">Quetta</option>
+    </select>
     <br>
     <label for="program">Program:</label>
     <select id="program" name="program" required>
