@@ -57,5 +57,11 @@ body img {
     width: 25%;
 }
 label {
-    
+
+}
+
+button:hover {
+    background-color: lightblue;
+    color: green;
+    transition: 0.3s;
 }
