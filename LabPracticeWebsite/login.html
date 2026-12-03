@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Practice Website</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <header>
+        <h1>Welcome to Muhammad Abdullah 2601563 Lab Practice Website Login Page</h1>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="form.html" class="active">Form</a>
+        <a href="about.html" class="active">About</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="login.html" class="active">Login</a>
+    </nav>
+    </header>
+</head>
+<body>
+    <div class="login-container">
+    <center>
+        <h1>Login</h1>
+    </center>
+    </div>
+    <fieldset>
+        <legend style="text-align: center; color: green">Login Form</legend>
+        <form id="loginForm" action="#" method="post">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required  pattern="^[a-zA-Z0-9_]{5,20}$" title="Username must be 5-20 characters long and contain only letters, numbers, and underscores.">
+            <br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,20}$" title="Password must be 8-20 characters long and contain at least one uppercase letter, one lowercase letter, one number, and one special character.">
+            <br>
+            <label for="rememberMe">Remember Me:</label>
+            <input type="checkbox" id="rememberMe" name="rememberMe">
+            <br>
+            <button type="submit" value="Login">Login</button>
+        </form>
+</body>
+</html>
